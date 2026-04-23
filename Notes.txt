@@ -1,0 +1,1 @@
+Designed an AI-backed product analysis system with dynamic data extraction using LLM APIs, implementing intelligent fallback mechanisms and structured JSON parsing for reliable backend processing.
